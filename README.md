@@ -38,10 +38,8 @@ Hoy aplico ese mismo rigor a la programación: construyo aplicaciones web intera
 | Proyecto | Descripción | Stack Tecnológico | Enlace |
 | :--- | :--- | :--- | :--- |
 | **Looserfit E-Commerce** | Plataforma completa de fitness y e-commerce interactivo de alto rendimiento. Panel de admin y pasarela de pago. | `React` `Node.js` `MongoDB` `Tailwind` | [Ver Código](https://github.com/saraviadev/portfolio.web/tree/main) |
-| **Arquitectura E-Commerce UTN** | API lista para producción con Node.js y MongoDB. Autenticación JWT, control de roles y carrito. | `Node.js` `Express` `MongoDB` `JWT` | [Ver Código](#) |
-| **Identity Provider API** | Microservicio de autenticación independiente usando OAuth2 y JWT. Seguridad OWASP 2025. | `TypeScript` `Express` `Redis` | [Ver Código](#) |
-
-*(Nota: Podés reemplazar los `#` con los links a los repositorios reales).*
+| **Arquitectura E-Commerce UTN** | API lista para producción con Node.js y MongoDB. Autenticación JWT, control de roles y carrito. | `Node.js` `Express` `MongoDB` `JWT` | [Ver Código](https://github.com/saraviadev/ecommerce-api-utn) |
+| **Identity Provider API** | Microservicio de autenticación independiente usando OAuth2 y JWT. Seguridad OWASP 2025. | `TypeScript` `Express` `Redis` | [Ver Código](https://github.com/saraviadev/identity-provider-service) |
 
 ---
 
