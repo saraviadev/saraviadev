@@ -78,16 +78,3 @@ Hoy aplico ese mismo rigor a la programación: construyo aplicaciones web intera
 - **Técnico Maestro Mayor de Obras** | *Escuela Técnica N° 1 de Escobar* | 2016 - 2023.
 
 ---
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=46theosaravia46-cyber&show_icons=true&bg_color=000000&title_color=ffffff&text_color=c9d1d9&icon_color=38B2AC&border_color=222222&hide_border=false" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=46theosaravia46-cyber&layout=compact&bg_color=000000&title_color=ffffff&text_color=c9d1d9&border_color=222222&hide_border=false" alt="Top Languages" width="48%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <i>"El código limpio no es un lujo, es la base de un sistema escalable."</i>
-</div>
